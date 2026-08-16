@@ -95,8 +95,41 @@ README.md           # 프로젝트 설명 문서
 .gitignore           # Git 추적 제외 파일 목록
 ```
 
-<img width="312" height="258" alt="image" src="https://github.com/user-attachments/assets/387e713d-517e-469e-9f50-500f052c54f0" />
+---
+# 깃허브 저장소 URL
 
-<img width="458" height="120" alt="image" src="https://github.com/user-attachments/assets/dd2d612a-f920-4025-ad12-9c2ade90e895" />
+![alt text](png/2026-08-13%20171922.png)
 
-![alt text](image.png)
+
+---
+# VS Code Python 버전
+
+![alt text](png/2026-08-13%20172335.png)
+
+
+---
+# Git 설정
+
+![alt text](png/2026-08-14%20165551.png)
+
+---
+
+# 프롬프트 관리
+
+![alt text](png/스크린샷%202026-08-16%20104110.png)
+
+
+---
+
+# 기록보기
+
+
+![alt text](png/2스크린샷%202026-08-16%20104924.png)
+
+
+---
+
+# 로그확인
+
+
+![alt text](png/로그확인.png)
